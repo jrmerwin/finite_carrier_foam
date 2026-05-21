@@ -1,0 +1,4 @@
+family_label,decomposition,bridge_peak_pass,stopped_reason,drive_step_count,bridge_peak_C_AB,planned_valid_contacts,dynamic_replacement_contacts,dynamic_no_plan_contacts,final_C_A,final_C_B,final_C_spent,bridge_identity_pass,exact_fracture_law_pass
+E30_dynamic_10p5,10+5,False,no_current_zero_anchor_replacement at 318-1929 local_index=9,9,9,0,0,9,0,0,0,False,False
+E30_dynamic_8p7,8+7,False,no_current_zero_anchor_replacement at 221-592 local_index=7,7,7,0,0,7,0,0,0,False,False
+E30_dynamic_8p4p3,8+4+3,False,no_current_zero_anchor_replacement at 221-592 local_index=7,7,7,0,0,7,0,0,0,False,False

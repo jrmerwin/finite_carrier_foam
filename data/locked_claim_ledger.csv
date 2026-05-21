@@ -1,0 +1,12 @@
+domain,claim,locked,evidence_source
+carrier_vacuum,"unique carrier C=(0,1,2)",True,self-reproducing count-face law
+carrier_vacuum,"hard-core C sea at 1e6, rho_C=0.01909246, no active C-C contacts",True,reduced-sector run
+carrier_vacuum,paired capsule collars for extracted carriers,True,paired-collar success 1.0
+E30,primary 11+4 route reaches C_AB=15 and fractures 15 -> 8+7+15 spent,True,K11B5/K11D
+E30,alternate dynamic E30 families did not reach bridge peak,True,K11B8 dynamic family replay
+E30,"zero-anchor reroute law: contact conserves, feeder actualizes",True,K9I5
+E30,final feeder fork is structurally confluent with capsule orientation duality,True,K9I3
+E30,B-hub 866 is upstream route-memory line-graph resonance proxy,True,K11C3
+E30,final bottleneck fracture scar localizes to 78-1549,True,K11C4
+E30,B-hub does not cool into strict K3 in 5000 undriven steps,True,K11C5
+guardrail,strict shell-graph K3/baryon promotion is disallowed,True,K11C1/K11C2/K11C4

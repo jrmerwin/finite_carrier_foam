@@ -1,0 +1,2 @@
+round,active_boundary_faces,active_carriers_C012,rho_C,distinct_count_face_types,count_space_entropy,C_C_edge_contacts,C_C_vertex_contacts,paired_collar_success,edge_neighborhood_completion,max_shared_shell_hub_degree
+1000000,2000004,38185,0.01909246,97223,7.9897,0,0,1.0,1.0,86

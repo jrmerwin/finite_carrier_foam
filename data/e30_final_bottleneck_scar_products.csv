@@ -1,0 +1,5 @@
+face_id,role,side_class,active_now,current_counts,current_family,in_capsule_table,shell_edge_key,oriented_shell_edge,paired_k,back_m,chi_km,origin_parent_bridge_face_id,origin_global_step,origin_bridge_edge_key,origin_bridge_oriented_edge,origin_source_contact_face_id,origin_replacement_zero_anchor_face_id,origin_source_feeder_face_id,inherited_final_edge_nodes,inherits_node_78,inherits_node_1549,final_bottleneck_product_class
+5730090,,spent,False,"(1, 2, 3)",other,False,,,,,,5730090,14,78-1549,78->1549,4817359,5730085,5730086,,False,False,spent_final_edge_bridge_parent_identity
+5730096,,spent,False,"(1, 2, 3)",other,False,,,,,,5730096,15,78-1549,1549->78,5019142,5730091,5730093,,False,False,spent_final_closure_bridge_parent_identity
+5730138,,A,True,"(0, 1, 2)",carrier_C_012,True,78-1605789,1605789->78,3.0,657.0,164.5,5730090,14,78-1549,78->1549,4817359,5730085,5730086,78,True,False,pre_final_edge_fracture_scar_product
+5730141,,B,True,"(0, 1, 2)",carrier_C_012,True,1549-1673050,1673050->1549,3.0,158.0,39.75,5730096,15,78-1549,1549->78,5019142,5730091,5730093,1549,False,True,final_closure_fracture_scar_product

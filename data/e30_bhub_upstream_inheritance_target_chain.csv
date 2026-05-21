@@ -1,0 +1,4 @@
+face_id,side_class,current_counts,current_family,child_shell_edge_key,child_oriented_shell_edge,paired_k,back_m,chi_km,origin_parent_bridge_face_id,origin_global_step,origin_frontier_pair,origin_bridge_edge_key,origin_bridge_oriented_edge,origin_source_contact_face_id,origin_replacement_zero_anchor_face_id,origin_source_feeder_face_id,inherited_origin_shell_nodes,inherits_expected_B_hub_node_866,final_bottleneck_scar_pass,route_scar_pass
+5730102,B,"(0, 1, 2)",carrier_C_012,866-786811,786811->866,3,248,62.25,5730018,2,1085-1882,173-866,866->173,2360425,5730013,5730015,866,True,False,True
+5730108,B,"(0, 1, 2)",carrier_C_012,866-1142509,1142509->866,3,248,62.25,5730030,4,1085-1882,91-866,866->91,3427519,5730025,5730027,866,True,False,True
+5730120,B,"(0, 1, 2)",carrier_C_012,866-1479203,1479203->866,3,248,62.25,5730054,8,1085-1882,91-866,866->91,4437601,5730049,5730051,866,True,False,True
